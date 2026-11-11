@@ -1,0 +1,83 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Illustrative route"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -79.387,
+            43.642
+          ],
+          [
+            -79.386,
+            43.643
+          ],
+          [
+            -79.384,
+            43.6437
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Illustrative survey area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.386,
+              43.642
+            ],
+            [
+              -79.3848,
+              43.642
+            ],
+            [
+              -79.3848,
+              43.6428
+            ],
+            [
+              -79.386,
+              43.6428
+            ],
+            [
+              -79.386,
+              43.642
+            ]
+          ],
+          [
+            [
+              -79.3857,
+              43.6422
+            ],
+            [
+              -79.3857,
+              43.6426
+            ],
+            [
+              -79.3851,
+              43.6426
+            ],
+            [
+              -79.3851,
+              43.6422
+            ],
+            [
+              -79.3857,
+              43.6422
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

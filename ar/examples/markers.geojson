@@ -1,0 +1,44 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Observation A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3865,
+          43.6428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Observation B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3853,
+          43.6435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Observation C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3844,
+          43.6424
+        ]
+      }
+    }
+  ]
+}

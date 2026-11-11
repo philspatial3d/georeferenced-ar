@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Cpath fill=%27%2380ede0%27 d=%27M16 2 30 16 16 30 2 16z%27/%3E%3C/svg%3E"
+    />
+    <title>Fieldframe · Five examples</title>
+    <link rel="stylesheet" href="doc.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="../ar.html"
+        >◈ FIELDFRAME <small>EXAMPLE COLLECTION</small></a
+      >
+      <nav>
+        <a href="index.html">Guide</a><a href="../ar.html">Open viewer ↗</a>
+      </nav>
+    </header>
+    <main>
+      <div class="eyebrow">FIVE WAYS TO BEGIN</div>
+      <h1>Geographic layers.<br />Beyond buildings.</h1>
+      <p>
+        Each example opens a fresh viewer at the Toronto anchor. The first three
+        use bundled synthetic data, not surveyed observations. Mapbox needs your
+        public token; WMS needs an available external service.
+      </p>
+      <div class="cards">
+        <article>
+          <div class="eyebrow">01 / OBSERVATIONS</div>
+          <h2>Three field markers</h2>
+          <p>
+            Load three GeoJSON points. Inspect their names on the map and view
+            them as metre-scale spheres in 3D. In AR, markers are fixed to
+            geographic locations.
+          </p>
+          <p>
+            <a href="../examples/markers.geojson" download>Download GeoJSON</a>
+          </p>
+          <a class="launch" href="../ar.html?example=markers"
+            >Open markers ↗</a
+          >
+        </article>
+        <article>
+          <div class="eyebrow">02 / ROUTES & AREAS</div>
+          <h2>A route and survey zone</h2>
+          <p>
+            A line and polygon with an interior hole. Check that the hole stays
+            open. Demonstrates paths, environmental zones and field boundaries
+            without building parameters.
+          </p>
+          <p>
+            <a href="../examples/survey.geojson" download>Download GeoJSON</a>
+          </p>
+          <a class="launch" href="../ar.html?example=survey"
+            >Open route & area ↗</a
+          >
+        </article>
+        <article>
+          <div class="eyebrow">03 / RASTER OVERLAY</div>
+          <h2>Illustrative coverage</h2>
+          <p>
+            A transparent PNG placed at bounds −79.388,43.641,−79.383,43.645.
+            The colours are illustrative, not measurements. Fade it over the map
+            or inspect its plane in 3D.
+          </p>
+          <p><a href="../examples/coverage.png" download>Download PNG</a></p>
+          <a class="launch" href="../ar.html?example=raster">Open raster ↗</a>
+        </article>
+        <article>
+          <div class="eyebrow">04 / MAPBOX VECTOR</div>
+          <h2>Nearby road geometry</h2>
+          <p>
+            Prefills <code>mapbox.mapbox-streets-v8</code> and source-layer
+            <code>road</code>. Enter your public token and load nine zoom-16
+            tiles. Tiles are clipped and may duplicate edge features; this is a
+            local snapshot, not a complete network.
+          </p>
+          <p>
+            <a href="../examples/mapbox-layer.json" download
+              >Download layer JSON</a
+            >
+          </p>
+          <a class="launch" href="../ar.html?example=mapbox"
+            >Set up Mapbox ↗</a
+          >
+        </article>
+        <article>
+          <div class="eyebrow">05 / WMS SERVICE</div>
+          <h2>A geographic image service</h2>
+          <p>
+            Loads a minimal capabilities example for the mundialis OpenStreetMap
+            WMS. Uses WMS 1.1.1 / EPSG:4326. Select the named layer, then “Add
+            WMS image” to request imagery for the default bounds. Provider
+            availability, CORS and supported CRS apply.
+          </p>
+          <p>
+            <a href="../examples/wms.xml" download>Download WMS XML</a> ·
+            <a
+              href="https://ows.mundialis.de/services/service?SERVICE=WMS&amp;REQUEST=GetCapabilities"
+              >Provider capabilities</a
+            >
+          </p>
+          <a class="launch" href="../ar.html?example=wms">Set up WMS ↗</a>
+        </article>
+      </div>
+      <h2>Try the same data in the field</h2>
+      <p>
+        The bundled samples are around Toronto; camera AR will only align there.
+        For your own location, replace the sample coordinates or load your own
+        data after setting the anchor. Choose “Use my location” before loading
+        data. Map and 3D previews work anywhere.
+      </p>
+    </main>
+  </body>
+</html>

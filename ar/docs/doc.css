@@ -1,0 +1,76 @@
+@import url("../style.css");
+body {
+  background: #101d28;
+}
+main {
+  max-width: 1050px;
+  margin: 120px auto 70px;
+  padding: 0 25px;
+}
+main h1 {
+  font-size: 52px;
+}
+main h2 {
+  margin-top: 32px;
+}
+main p,
+main li {
+  color: #bbced5;
+  max-width: 800px;
+}
+main li {
+  border: 0;
+}
+main code {
+  background: #223c49;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+main .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+article {
+  padding: 25px;
+  border: 1px solid #ffffff20;
+  border-radius: 14px;
+  background: #152a36;
+}
+article h2 {
+  margin-top: 10px;
+  font-size: 24px;
+}
+article a.launch {
+  display: inline-block;
+  border: 1px solid #80ede066;
+  padding: 9px 16px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+pre {
+  overflow: auto;
+  white-space: pre-wrap;
+  padding: 15px;
+  background: #0a1922;
+}
+table {
+  border-collapse: collapse;
+}
+th,
+td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #ffffff20;
+}
+ol {
+  padding-left: 22px;
+}
+@media (max-width: 700px) {
+  main {
+    margin-top: 100px;
+  }
+  main h1 {
+    font-size: 36px;
+  }
+}

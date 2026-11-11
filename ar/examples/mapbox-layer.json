@@ -1,0 +1,9 @@
+{
+  "id": "roads",
+  "type": "line",
+  "source": {
+    "type": "vector",
+    "url": "mapbox://mapbox.mapbox-streets-v8"
+  },
+  "source-layer": "road"
+}
